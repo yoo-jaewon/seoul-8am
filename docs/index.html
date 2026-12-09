@@ -91,7 +91,7 @@ function draw() {
     else { color = "#3a4150"; r = 3; op = 0.8; }
     const m = L.circleMarker([s.y, s.x], { radius:r, color: s === picked ? "#fff" : color, weight: s === picked ? 2 : 0, fillColor:color, fillOpacity:op })
       .on("click", () => pick(s)).addTo(layer);
-    if (top && mode === "dir") m.bindTooltip(s.역, { permanent: true, direction: "right", className: "lab", offset: [r, 0] });
+    if (top && mode === "dir") m.bindTooltip(s.역, { permanent: true, interactive: true, direction: "right", className: "lab", offset: [r, 0] });
     else m.bindTooltip(s.역, { className: "lab" });
   }
 }
